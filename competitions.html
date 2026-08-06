@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ravi Shah - Competitions &amp; Crowdsourcing</title>
+    <link rel="stylesheet" href="assets/style.css?v=2">
+    <link rel="icon" href="assets/profile.svg">
+    <script>
+        (function () {
+            var t = localStorage.getItem('theme') || 'dark';
+            document.documentElement.setAttribute('data-theme', t);
+        })();
+    </script>
+</head>
+<body>
+    <div class="container">
+        <nav class="topnav">
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="publications.html">Publications</a>
+                <a href="competitions.html" class="active">Competitions &amp; Crowdsourcing</a>
+            </div>
+            <button id="theme-toggle" class="theme-toggle" aria-label="Toggle color theme" title="Toggle light/dark theme"></button>
+        </nav>
+
+        <section>
+            <h2 class="section-title">Competitions &amp; Crowdsourcing</h2>
+            <div class="bio" style="margin-bottom: var(--spacing-xl);">
+                <p>I believe competitive crowdsourcing is one of the best ways to put the
+                latest research techniques to the test and hill climb on specific tasks.
+                As such, I have spent a significant amount of time on both the competitive
+                side and the crowdsourcing side of these communities.</p>
+                <p>Notably, I became a <a href="https://www.kaggle.com/ravishah1">Kaggle</a>
+                Discussions Grandmaster for being the 15th most upvoted user on a platform
+                of over 20 million people.</p>
+            </div>
+            <div id="competitions-all" class="publications"></div>
+        </section>
+    </div>
+
+    <script src="assets/competitions.js?v=4"></script>
+    <script src="assets/theme.js"></script>
+    <script>renderCompetitions('competitions-all');</script>
+</body>
+</html>
