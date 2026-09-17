@@ -85,12 +85,17 @@ a:hover {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: var(--spacing-md);
     margin-bottom: var(--spacing-xl);
 }
 
 .nav-links {
     display: flex;
+    flex-wrap: wrap;
     gap: var(--spacing-lg);
+    /* Allow the row to shrink below its content width so links wrap
+       instead of overflowing once there are several of them. */
+    min-width: 0;
 }
 
 .nav-links a {
@@ -333,6 +338,11 @@ a:hover {
 @media (max-width: 700px) {
     body {
         padding: var(--spacing-md) var(--spacing-md) var(--spacing-lg);
+    }
+
+    .nav-links {
+        gap: var(--spacing-md);
+        font-size: 0.9rem;
     }
 
     .profile {

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ravi Shah - Athletics</title>
+    <link rel="stylesheet" href="assets/style.css?v=3">
+    <link rel="icon" href="assets/profile.svg">
+    <script>
+        (function () {
+            var t = localStorage.getItem('theme') || 'dark';
+            document.documentElement.setAttribute('data-theme', t);
+        })();
+    </script>
+</head>
+<body>
+    <div class="container">
+        <nav class="topnav">
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="publications.html">Publications</a>
+                <a href="competitions.html">Competitions &amp; Crowdsourcing</a>
+                <a href="athletics.html" class="active">Athletics</a>
+            </div>
+            <button id="theme-toggle" class="theme-toggle" aria-label="Toggle color theme" title="Toggle light/dark theme"></button>
+        </nav>
+
+        <section>
+            <h2 class="section-title">Athletics</h2>
+            <div id="athletics-all" class="publications"></div>
+        </section>
+    </div>
+
+    <script src="assets/athletics.js?v=3"></script>
+    <script src="assets/theme.js"></script>
+    <script>renderAthletics('athletics-all');</script>
+</body>
+</html>
