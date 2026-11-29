@@ -10,6 +10,15 @@
 // Reverse chronological order.
 const COMPETITIONS = [
     {
+        title: "Anthropic × Adaptyv Bio Binder Design Competition",
+        result: "Invited Team · Track 1",
+        date: "10/2026",
+        image: "assets/figs_comps/anthropic_x_adaptyv_fig.png",
+        links: [
+            { label: "Competition", url: "https://proteinbase.com/competitions/anthropic-adaptyv-2026" }
+        ]
+    },
+    {
         title: "Google Cloud Next '24 Kaggle Hackathon",
         result: "2nd Place Prize",
         date: "04/2024",
